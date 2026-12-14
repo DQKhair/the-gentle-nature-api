@@ -1,0 +1,48 @@
+# Backend on its own: PostgreSQL and the API.
+#   cp .env.example .env   (fill in JWT_SECRET, ADMIN_PASSWORD_HASH, POSTGRES_PASSWORD)
+#   docker compose up -d --build
+#   docker compose run --rm api npm run seed      (first time only: imports the starting catalog)
+# The whole site (storefront, API, database, optional Cloudflare Tunnel) starts from the web repository's compose file.
+name: the-gentle-nature
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-gentle}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-gentle_nature}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      # Only reachable from this machine, for npm run start:dev and database tools.
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgres://${POSTGRES_USER:-gentle}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-gentle_nature}
+      DATABASE_SSL: "false"
+      STORAGE_ROOT: /app/storage/uploads
+    volumes:
+      - media:/app/storage
+    ports:
+      - "127.0.0.1:${API_PORT:-4000}:4000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db-data:
+  media:

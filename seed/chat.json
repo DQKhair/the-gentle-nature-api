@@ -1,0 +1,336 @@
+{
+  "topics": [
+    {
+      "id": "oily-acne-skin",
+      "question": "Da nhờn, dễ nổi mụn nên dùng gì?",
+      "keywords": [
+        "mụn",
+        "da mụn",
+        "nổi mụn",
+        "trị mụn",
+        "thâm",
+        "thâm mụn",
+        "da nhờn",
+        "nhờn",
+        "dầu thừa",
+        "bóng dầu",
+        "lỗ chân lông"
+      ],
+      "answer": "Với da nhờn và da dễ nổi mụn, bạn có thể bắt đầu với Sữa rửa mặt tinh chất trái nhàu D&H để làm sạch và giảm dầu thừa, sau đó chấm Kem mụn Aori Bio lên vùng da có mụn để làm dịu và hỗ trợ mờ thâm. Ban ngày nhớ dùng kem chống nắng nhé.",
+      "productSlugs": [
+        "sua-rua-mat-tinh-chat-trai-nhau-dh",
+        "kem-mun-aori-bio-acne-spot-treatment",
+        "kem-chong-nang-antisun-spf50"
+      ],
+      "featured": true
+    },
+    {
+      "id": "daily-sunscreen",
+      "question": "Kem chống nắng nào dùng hằng ngày?",
+      "keywords": [
+        "chống nắng",
+        "kem chống nắng",
+        "spf",
+        "nắng",
+        "tia uv",
+        "uv",
+        "đi nắng"
+      ],
+      "answer": "Kem chống nắng Antisun có chỉ số SPF50+ PA+++, dạng lotion dễ tán, giúp bảo vệ da trước tia UVA/UVB và dưỡng ẩm nhẹ. Bạn thoa trước khi ra nắng và thoa lại nhiều lần trong ngày để giữ hiệu quả.",
+      "productSlugs": [
+        "kem-chong-nang-antisun-spf50"
+      ],
+      "featured": true
+    },
+    {
+      "id": "gentle-shampoo",
+      "question": "Dầu gội nào dịu nhẹ cho da đầu nhạy cảm?",
+      "keywords": [
+        "dầu gội",
+        "gội đầu",
+        "gội",
+        "tóc",
+        "gàu",
+        "ngứa da đầu",
+        "tóc khô",
+        "rụng tóc",
+        "dầu xả"
+      ],
+      "answer": "Dầu gội thảo mộc Hoa Vương làm từ bồ kết, gừng và tinh dầu bưởi, làm sạch da đầu dịu nhẹ, hỗ trợ hạn chế gàu ngứa và giúp tóc suôn mượt mà không cần dầu xả. Thành phần lành tính nên người có da đầu nhạy cảm cũng dùng được.",
+      "productSlugs": [
+        "dau-goi-thao-moc-hoa-vuong"
+      ],
+      "featured": true
+    },
+    {
+      "id": "moisturizing-body-wash",
+      "question": "Sữa tắm nào giữ ẩm và thơm lâu?",
+      "keywords": [
+        "sữa tắm",
+        "tắm",
+        "thơm",
+        "hương thơm",
+        "mùi thơm",
+        "giữ ẩm",
+        "khô căng"
+      ],
+      "answer": "Sữa tắm Moon Kiss Ngọc Trai dạng gel làm sạch nhẹ nhàng mà vẫn giữ ẩm tự nhiên cho da. Bột ngọc trai và chiết xuất trà xanh giúp da tươi mới, còn hương tuyết tùng, xạ hương trắng và hổ phách tạo cảm giác thư giãn sau khi tắm.",
+      "productSlugs": [
+        "sua-tam-moon-kiss-ngoc-trai"
+      ],
+      "featured": false
+    },
+    {
+      "id": "coffee-scrub",
+      "question": "Tẩy tế bào chết cà phê hợp với da nào?",
+      "keywords": [
+        "tẩy tế bào chết",
+        "tẩy da chết",
+        "tế bào chết",
+        "cà phê",
+        "da xỉn",
+        "xỉn màu",
+        "mụn đầu đen",
+        "mụn cám",
+        "da khô"
+      ],
+      "answer": "Tẩy tế bào chết cà phê D&H Skin UV dùng cho da mặt, phù hợp mọi loại da và đặc biệt hợp với da khô, da xỉn màu. Bột cà phê nghiền mịn giúp làm sạch lỗ chân lông, hạn chế mụn đầu đen, mụn cám và giúp da sáng mịn hơn.",
+      "productSlugs": [
+        "tay-te-bao-chet-ca-phe-dh-skin-uv"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shipping-fee",
+      "question": "Phí vận chuyển thế nào?",
+      "keywords": [
+        "phí ship",
+        "ship",
+        "vận chuyển",
+        "giao hàng",
+        "phí giao",
+        "freeship",
+        "miễn phí"
+      ],
+      "answer": "Tiệm miễn phí vận chuyển toàn quốc cho đơn hàng từ {{freeShippingThreshold}}. Bạn nhắn Zalo để tiệm tư vấn thêm nhé.",
+      "productSlugs": [],
+      "cta": "zalo",
+      "featured": true
+    },
+    {
+      "id": "how-to-order",
+      "question": "Muốn mua sản phẩm thì làm thế nào?",
+      "keywords": [
+        "đặt hàng",
+        "mua hàng",
+        "mua",
+        "thanh toán",
+        "chốt đơn",
+        "order",
+        "đặt mua"
+      ],
+      "answer": "Bạn bấm \"Cần tư vấn\" ở sản phẩm quan tâm và để lại số điện thoại, tiệm sẽ liên hệ tư vấn và hướng dẫn bạn các bước tiếp theo. Bạn cũng có thể bấm biểu tượng trái tim để lưu sản phẩm vào mục Yêu thích và xem lại sau.",
+      "productSlugs": [],
+      "cta": "zalo",
+      "featured": true
+    },
+    {
+      "id": "skin-care-combo",
+      "question": "Combo chăm da gồm những gì?",
+      "keywords": [
+        "combo",
+        "trọn bộ",
+        "bộ chăm da",
+        "ưu đãi",
+        "khuyến mãi",
+        "túi vải",
+        "quà tặng"
+      ],
+      "answer": "Combo sạch da gồm sữa rửa mặt, tẩy tế bào chết, kem chấm mụn và kem chống nắng. Khi mua trọn bộ, tiệm tặng kèm một túi vải canvas.",
+      "productSlugs": [
+        "sua-rua-mat-tinh-chat-trai-nhau-dh",
+        "tay-te-bao-chet-ca-phe-dh-skin-uv",
+        "kem-mun-aori-bio-acne-spot-treatment",
+        "kem-chong-nang-antisun-spf50"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pregnancy-children",
+      "question": "Mẹ bầu, trẻ nhỏ có dùng được không?",
+      "keywords": [
+        "mẹ bầu",
+        "bầu",
+        "mang thai",
+        "trẻ em",
+        "trẻ nhỏ",
+        "em bé",
+        "cho con bú"
+      ],
+      "answer": "Theo nhà sản xuất, Dầu gội thảo mộc Hoa Vương dùng được cho mẹ bầu và trẻ nhỏ, còn Nước giặt sinh học iWash dùng giặt được đồ cho trẻ em và trẻ sơ sinh. Với các sản phẩm khác, tiệm chưa có thông tin chính thức, bạn nên hỏi ý kiến bác sĩ trước khi dùng hoặc nhắn Fanpage để được tư vấn.",
+      "productSlugs": [
+        "dau-goi-thao-moc-hoa-vuong",
+        "nuoc-giat-sinh-hoc-iwash"
+      ],
+      "cta": "fanpage",
+      "featured": false
+    },
+    {
+      "id": "talk-to-shop",
+      "question": "Tư vấn trực tiếp với tiệm",
+      "keywords": [
+        "tư vấn",
+        "liên hệ",
+        "nhắn tin",
+        "hotline",
+        "số điện thoại",
+        "zalo",
+        "fanpage",
+        "facebook",
+        "nhân viên"
+      ],
+      "answer": "Bạn bấm nút bên dưới để nhắn Zalo tư vấn của tiệm, hoặc nhắn Fanpage Tiệm Mộc Lành để được tư vấn trực tiếp nhé.",
+      "productSlugs": [],
+      "cta": "zalo",
+      "featured": true
+    },
+    {
+      "id": "surface-cleaner-bio-clear",
+      "question": "Xịt tẩy rửa Bio Clear lau được những gì?",
+      "keywords": [
+        "bio clear",
+        "bioclear",
+        "xịt đa năng",
+        "tẩy rửa",
+        "lau bếp",
+        "bàn bếp",
+        "lau inox",
+        "inox",
+        "tủ lạnh",
+        "đồ gỗ",
+        "lau gỗ",
+        "gạch men",
+        "ron gạch",
+        "lau chùi"
+      ],
+      "answer": "Xịt tẩy rửa đa năng Bio Clear được lên men từ enzym bồ hòn, vỏ dứa và chanh, thêm tinh dầu sả chanh. Bạn dùng được cho inox (bàn ăn, bàn bếp, bên trong tủ lạnh), đồ gỗ sơn PU mà không làm hư gỗ, tường sơn dầu, gạch men và kim loại. Dạng xịt len được vào khe nhỏ và đường ron gạch khó lau.",
+      "productSlugs": [
+        "tay-rua-da-nang-bio-clear"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dish-soap-isure",
+      "question": "Nước rửa chén iSure có hại da tay không?",
+      "keywords": [
+        "isure",
+        "i sure",
+        "nước rửa chén",
+        "rửa chén",
+        "rửa bát",
+        "chén bát",
+        "dầu mỡ",
+        "mùi tanh",
+        "da tay",
+        "hại tay"
+      ],
+      "answer": "Nước rửa chén iSure chứa enzyme sinh học 16000 ppm, giúp làm sạch dầu mỡ trên chén dĩa và dụng cụ nhà bếp, khử mùi tanh và làm sạch khuẩn. Theo nhà sản xuất, sản phẩm không làm hại da tay. Bạn chỉ cần tránh để dính vào mắt và cất xa tầm tay trẻ em.",
+      "productSlugs": [
+        "nuoc-rua-chen-bat-isure-750ml"
+      ],
+      "featured": false
+    },
+    {
+      "id": "laundry-iwash",
+      "question": "Nước giặt iWash có mấy loại, giặt đồ em bé được không?",
+      "keywords": [
+        "iwash",
+        "i wash",
+        "nước giặt",
+        "giặt đồ",
+        "giặt máy",
+        "giặt tay",
+        "đồ em bé",
+        "đồ trẻ em",
+        "đồ sơ sinh",
+        "quần áo",
+        "mềm vải",
+        "giữ màu",
+        "nước giặt xanh",
+        "nước giặt hồng"
+      ],
+      "answer": "Nước giặt sinh học iWash làm từ bồ hòn lên men, enzyme sinh học, muối biển sâu và tinh dầu, hỗ trợ làm sạch, giữ màu, làm mềm vải và không gây kích ứng da. Theo nhà sản xuất, iWash giặt được đồ cho người lớn, trẻ em và trẻ sơ sinh. Khi mua bạn chọn một trong 2 loại: xanh dương hương dịu mát hoặc hồng hương hoa nguyệt quế. Mỗi lần giặt khoảng 5kg đồ chỉ cần 10ml.",
+      "productSlugs": [
+        "nuoc-giat-sinh-hoc-iwash"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mouthwash-az-care",
+      "question": "Nước súc miệng AZ Care dùng thế nào?",
+      "keywords": [
+        "az care",
+        "azcare",
+        "súc miệng",
+        "nước súc miệng",
+        "hơi thở",
+        "hôi miệng",
+        "thơm miệng",
+        "sâu răng",
+        "ê buốt",
+        "ê răng",
+        "răng miệng"
+      ],
+      "answer": "Nước súc miệng AZ Care có tinh dầu bạc hà, chiết xuất trà xanh, tinh chất đinh lăng và lược vàng, giúp bảo vệ răng miệng khỏi vi khuẩn gây sâu răng, hỗ trợ làm giảm ê buốt và cho hơi thở thơm mát lâu. Bạn dùng 2 lần mỗi ngày sau khi đánh răng: súc với 10ml trong 30 giây rồi nhổ đi, không được nuốt. Sản phẩm dành cho người từ 12 tuổi trở lên.",
+      "productSlugs": [
+        "nuoc-suc-mieng-az-care"
+      ],
+      "featured": false
+    },
+    {
+      "id": "massage-balm-papaky",
+      "question": "Cao tiêu ngũ sắc Papaky dùng để làm gì?",
+      "keywords": [
+        "papaky",
+        "cao tiêu",
+        "tiêu ngũ sắc",
+        "xoa bóp",
+        "massage",
+        "mỏi vai",
+        "vai gáy",
+        "mỏi cổ",
+        "đau vai",
+        "nhức mỏi",
+        "vết bầm",
+        "bầm tím"
+      ],
+      "answer": "Cao tiêu ngũ sắc Papaky dùng để massage cho da, với tiêu ngũ sắc, bông mã đề, sáp ong, tinh dầu khuynh diệp và menthol. Khi xoa bóp vai gáy, cao giúp làm ẩm da, tạo cảm giác thư giãn, hỗ trợ lưu thông máu huyết và giúp che mờ vết bầm. Bạn thoa một lượng vừa đủ, massage nhẹ đến khi thấm, dùng 2-3 lần mỗi ngày. Chỉ dùng ngoài da, không bôi lên vết thương hở và tránh mắt. Sản phẩm không thay thế thuốc, nếu đau nhức kéo dài bạn nên đi khám nhé.",
+      "productSlugs": [
+        "cao-tieu-ngu-sac-papaky"
+      ],
+      "featured": false
+    },
+    {
+      "id": "intimate-care-soothe",
+      "question": "Bọt vệ sinh Soothe+ có loại cho nam và nữ không?",
+      "keywords": [
+        "soothe",
+        "bọt vệ sinh",
+        "vệ sinh vùng kín",
+        "vùng kín",
+        "dung dịch vệ sinh",
+        "vệ sinh nam",
+        "vệ sinh nữ",
+        "cho nam",
+        "cho nữ",
+        "phụ khoa",
+        "nam khoa"
+      ],
+      "answer": "Bọt vệ sinh vùng kín Soothe+ D&H có 2 loại để chọn khi mua: chai xanh dương dành cho nam và chai tím dành cho nữ. Dạng bọt với chiết xuất lá ổi, diếp cá, lavender và cúc la mã giúp làm sạch dịu nhẹ, loại bỏ vi khuẩn, bụi bẩn và khử mùi. Cách dùng: làm ướt bằng nước sạch, xịt bọt ra tay, massage nhẹ rồi rửa lại và lau khô. Đây là sản phẩm vệ sinh hằng ngày, không phải thuốc, nếu có dấu hiệu viêm nhiễm bạn nên đi khám bác sĩ.",
+      "productSlugs": [
+        "bot-ve-sinh-vung-kin-soothe-dh"
+      ],
+      "featured": false
+    }
+  ]
+}
